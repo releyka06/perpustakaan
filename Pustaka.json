@@ -1,0 +1,52 @@
+{
+  "books": [
+    {
+      "id": "B001",
+      "judul": "Laut Bercerita",
+      "penulis": "Leila S. Chudori",
+      "harga": 95000,
+      "konten": "fiksi",
+      "tag": ["novel", "drama", "sejarah"]
+    },
+    {
+      "id": "B002",
+      "judul": "Filosofi Teras",
+      "penulis": "Henry Manampiring",
+      "harga": 89000,
+      "konten": "nonfiksi",
+      "tag": ["psikologi", "filsafat", "self-help"]
+    },
+    {
+      "id": "B003",
+      "judul": "Atomic Habits",
+      "penulis": "James Clear",
+      "harga": 120000,
+      "konten": "nonfiksi",
+      "tag": ["kebiasaan", "produktivitas"]
+    },
+    {
+      "id": "B004",
+      "judul": "Bumi",
+      "penulis": "Tere Liye",
+      "harga": 82000,
+      "konten": "fiksi",
+      "tag": ["fantasi", "petualangan"]
+    },
+    {
+      "id": "B005",
+      "judul": "Sapiens",
+      "penulis": "Yuval Noah Harari",
+      "harga": 155000,
+      "konten": "nonfiksi",
+      "tag": ["sejarah", "sains", "antropologi"]
+    },
+    {
+      "id": "B006",
+      "judul": "Negeri 5 Menara",
+      "penulis": "Ahmad Fuadi",
+      "harga": 78000,
+      "konten": "fiksi",
+      "tag": ["motivasi", "novel"]
+    }
+  ]
+}
